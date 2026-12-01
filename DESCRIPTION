@@ -1,8 +1,8 @@
 Package: DaparToolshed
 Type: Package
 Title: Tools for the Differential Analysis of Proteins Abundance with R
-Version: 0.99.37
-Date: 2026-07-07
+Version: 1.0.0
+Date: 2026-10-29
 Authors@R: c(
     person(given = "Samuel", family = "Wieczorek",
     email = "samuel.wieczorek@cea.fr", role = c("cre", "aut"),
@@ -26,7 +26,7 @@ Description: The package DaparToolshed is a Bioconductor distributed R package w
 URL: https://github.com/edyp-lab/DaparToolshed, https://edyp-lab.github.io/DaparToolshed/
 BugReports: https://github.com/edyp-lab/DaparToolshed/issues
 License: Artistic-2.0
-Depends: R (>= 4.5.0)
+Depends: R (>= 4.6.0)
 Imports:
     BiocGenerics,
     matrixStats,
@@ -45,9 +45,11 @@ Imports:
     Matrix,
     stringr,
     graph,
-    igraph,
+    igraph (>= 2.0),
     preprocessCore,
-    dplyr
+    dplyr,
+    cp4p,
+    imp4p (>= 0.9)
 biocViews: 
     Proteomics,
     Normalization,
@@ -71,9 +73,7 @@ Suggests:
     DT,
     shinyWidgets,
     vsn, 
-    cp4p,
     limma,
-    imp4p (>= 0.9),
     impute,
     apcluster,
     diptest,

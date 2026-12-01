@@ -121,7 +121,7 @@ createQFeatures <- function(
     if (missing(typeDataset)) {
         stop("'typeDataset' is required")
     }
-
+  
     qdata <- data[,indQData]
     tmp.qMetacell <- NULL
     ind2delete <- NULL
@@ -184,7 +184,7 @@ createQFeatures <- function(
     # Get the metacell info
     qMetacell <- NULL
 
-      qMetacell <- BuildMetacell(
+      qMetacell <- DaparToolshed::BuildMetacell(
         from = software,
         level = typeDataset,
         qdata = SummarizedExperiment::assay(obj),
@@ -240,6 +240,8 @@ createQFeatures <- function(
       QFeatures::adjacencyMatrix(obj[[1]]) <- X
       
       # Create the connected components
+      cc <- getPepProtCC(X)
+      S4Vectors::metadata(obj[["Convert"]])$cc <- cc
     }
 
     
