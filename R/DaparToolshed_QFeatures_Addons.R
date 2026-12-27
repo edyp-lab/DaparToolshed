@@ -476,13 +476,12 @@ setMethod(
 
 
 
-#' @rdname QFeatures-accessors
-setGeneric("version", 
-  function(object, ...) standardGeneric("version"))
-setGeneric("version<-", 
+## The 'version' generic is provided by BiocGenerics
+setGeneric("version<-",
   function(object, ..., value) standardGeneric("version<-"))
 
 
+#' @importFrom BiocGenerics version
 #' @exportMethod version
 #' @rdname QFeatures-accessors
 setMethod(

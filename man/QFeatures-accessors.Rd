@@ -43,7 +43,6 @@
 \alias{analysis,QFeatures-method}
 \alias{analysis,SummarizedExperiment-method}
 \alias{analysis<-}
-\alias{version}
 \alias{version,QFeatures-method}
 \alias{version<-}
 \alias{design_qf}
@@ -143,8 +142,6 @@ analysis(object, ...)
 \S4method{analysis}{SummarizedExperiment}(object, slotName = "analysis")
 
 analysis(object, i, slotName = "analysis") <- value
-
-version(object, ...)
 
 \S4method{version}{QFeatures}(object, slotName = "version")
 
